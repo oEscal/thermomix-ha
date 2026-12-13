@@ -1,8 +1,8 @@
 # Thermomix for Home Assistant
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
-[![Validate](https://github.com/surfingbytes/thermomix-ha/actions/workflows/validate.yml/badge.svg)](https://github.com/surfingbytes/thermomix-ha/actions/workflows/validate.yml)
-[![GitHub release](https://img.shields.io/github/v/release/surfingbytes/thermomix-ha?include_prereleases)](https://github.com/surfingbytes/thermomix-ha/releases)
+[![Validate](https://github.com/oescal/thermomix-ha/actions/workflows/validate.yml/badge.svg)](https://github.com/oescal/thermomix-ha/actions/workflows/validate.yml)
+[![GitHub release](https://img.shields.io/github/v/release/oescal/thermomix-ha?include_prereleases)](https://github.com/oescal/thermomix-ha/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Live cooking state of a Thermomix® TM7 (and TM6) in Home Assistant: current
@@ -15,7 +15,7 @@ messages and an event entity for automations ("step changed", "done", ...).
 
 1. Add this repository to HACS as a custom repository (category *Integration*):
 
-   [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=surfingbytes&repository=thermomix-ha&category=integration)
+   [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=oescal&repository=thermomix-ha&category=integration)
 
 2. Install **Thermomix** from HACS and restart Home Assistant.
 3. Add the integration and sign in with your Cookidoo® account:
